@@ -246,7 +246,7 @@ export const SKILLS: SkillCategory[] = [
   {
     number: '06',
     title: 'Certifications & Credentials',
-    tags: 'CSFP (Cyber Security Fundamentals Program — Grand Master, ID-VRS-008), Hackviser CORE (HV-CORE-HO4ESOYZ)',
+    tags: 'Offensive Cybersecurity Internship — InLighnX Global (Certificate of Achievement, ITID6840), CSFP (Cyber Security Fundamentals — Grand Master, VRS-008), Hackviser CORE (HV-CORE-HO4ESOYZ)',
   },
   {
     number: '07',
@@ -287,7 +287,7 @@ export interface GitHubRepoItem {
 }
 
 /**
- * All 11 GitHub Repositories directly transcribed from the user's GitHub profile.
+ * All 10 GitHub Repositories directly transcribed from the user's GitHub profile.
  */
 export const GITHUB_REPOS: GitHubRepoItem[] = [
   {
@@ -330,16 +330,6 @@ export const GITHUB_REPOS: GitHubRepoItem[] = [
     updatedAgo: 'last week',
     isPublic: true,
     category: 'Network & Recon',
-  },
-  {
-    name: 'isha-sonaria-portfolio',
-    repo: 'isha-sonaria-portfolio',
-    description: 'Interactive high-performance cybersecurity portfolio featuring dark theme SOC aesthetic, Three.js WebGL effects, kinetic typography, and TryHackMe metrics showcase.',
-    language: 'TypeScript',
-    stars: 0,
-    updatedAgo: 'last week',
-    isPublic: true,
-    category: 'Web & Security',
   },
   {
     name: 'phishguard-ml',
@@ -1203,65 +1193,6 @@ export const PROJECTS: ProjectItem[] = [
           </div>
         </div>
         <div className="mt-2 text-center text-[10px] text-[#a5f3fc]">Merkle Root Validated</div>
-      </div>,
-    ],
-  },
-  {
-    number: '11',
-    name: 'Isha Sonaria Portfolio',
-    stack: 'TypeScript · React · Tailwind CSS · Three.js · Kinetic Motion',
-    summary: 'High-performance interactive cybersecurity portfolio website with SOC dark aesthetic and TryHackMe metrics.',
-    details: 'Custom engineered with dynamic scroll pinning, word-by-word reveal highlights, dual-track tools marquee, mobile-first responsive cards, and 100% accessible dark theme presentation.',
-    repo: 'isha-sonaria-portfolio',
-    accent: '#8b5cf6',
-    category: 'Web & Security',
-    stars: 0,
-    updatedAgo: 'last week',
-    screens: [
-      <div key="s1" className="u">
-        <div className="nb" />
-        <div className="t text-[#8b5cf6]">PORTFOLIO CORE</div>
-        <div className="sb">Cybersecurity Showcase</div>
-        <div className="p-2 rounded bg-[#1d1633] my-2 text-[10px] space-y-1.5">
-          <div className="font-bold text-white">Isha Sonaria</div>
-          <div className="text-[#c4b5fd]">SOC Analyst &amp; Threat Defense Specialist</div>
-          <div className="text-[9px] text-[#a78bfa]">TryHackMe Top 2% Globally · 100+ Labs</div>
-        </div>
-      </div>,
-      <div key="s2" className="u">
-        <div className="nb" />
-        <div className="t">DESIGN SYSTEM</div>
-        <div className="sb">Kinetic Typography &amp; Motion</div>
-        <div className="space-y-1.5 my-2 text-[10px]">
-          <div className="c flex justify-between p-1.5 rounded bg-[#271d47]">
-            <span>Anton Kinetic Font</span>
-            <span className="text-[#a78bfa]">Responsive clamp</span>
-          </div>
-          <div className="c flex justify-between p-1.5 rounded bg-[#271d47]">
-            <span>Pinning Engine</span>
-            <span className="text-[#4ade80]">Circular Wipe</span>
-          </div>
-          <div className="c flex justify-between p-1.5 rounded bg-[#271d47]">
-            <span>Tools Marquee</span>
-            <span className="text-[#38bdf8]">Dual Infinite</span>
-          </div>
-        </div>
-      </div>,
-      <div key="s3" className="u">
-        <div className="nb" />
-        <div className="t">PERFORMANCE</div>
-        <div className="sb">Lighthouse &amp; Accessibility</div>
-        <div className="g2 my-2">
-          <div className="c">
-            <em>Performance</em>
-            <div className="n text-[#4ade80]">99</div>
-          </div>
-          <div className="c">
-            <em>Accessibility</em>
-            <div className="n text-[#4ade80]">100</div>
-          </div>
-        </div>
-        <div className="mt-2 text-center text-[10px] text-[#c4b5fd]">Zero Slop · Production Ready</div>
       </div>,
     ],
   },

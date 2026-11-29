@@ -310,7 +310,7 @@ export default function App() {
         <a href="#exp">Experience</a>
         <a href="#contact">Contact</a>
         <a
-          href="/assets/aistudio/ISResume_96235500_96235500.pdf"
+          href="/assets/aistudio/Isha_Sonaria_Resume_Final_d820c878.pdf"
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -506,7 +506,7 @@ export default function App() {
               Projects
             </h2>
             <p className="text-[#a0aec0] text-sm md:text-base font-medium max-w-xl mx-auto">
-              11 Open-Source Cybersecurity Tools, Reconnaissance CLIs, Forensics Analyzers &amp; Security Platforms
+              {PROJECTS.length} Open-Source Cybersecurity Tools, Reconnaissance CLIs, Forensics Analyzers &amp; Security Platforms
             </p>
           </div>
 
@@ -655,18 +655,24 @@ export default function App() {
 
           <div className="bub">
             <div className="bx f" data-dr="1">
-              <h3>SOC Operations Trainee</h3>
-              <div className="o text-[#00d4ff]">VRSecurity (Cyber Security Fundamentals Program)</div>
-              <div className="d">Apr 2026 – Sep 2026</div>
+              <h3>Offensive Cybersecurity Intern</h3>
+              <div className="o text-[#ff3d9a]">InLighnX Global Pvt. Ltd.</div>
+              <div className="d">Sep 2026 – Nov 2026</div>
               <ul>
                 <li>
-                  Monitored real-time enterprise security events in Wazuh SIEM; prioritized, investigated, and escalated malicious network anomalies.
+                  Participated in a 2-month internship training program focused on Offensive Cybersecurity.
                 </li>
                 <li>
-                  Ran comprehensive network reconnaissance with Nmap, Nikto, Nuclei, and Wireshark to discover exposed ports, unpatched services, and security vulnerabilities.
+                  Gained practical exposure to offensive cybersecurity concepts and methodologies.
                 </li>
                 <li>
-                  Executed alert triage, analyzed packet captures, evaluated indicators of compromise (IOCs), and practiced structured incident response playbooks.
+                  Focused on technical learning, skill development, and hands-on cybersecurity knowledge.
+                </li>
+                <li>
+                  Developed an understanding of cybersecurity practices and professional responsibilities.
+                </li>
+                <li>
+                  Strengthened analytical thinking, problem-solving, and technical learning skills.
                 </li>
               </ul>
             </div>
@@ -674,18 +680,31 @@ export default function App() {
 
           <div className="bub">
             <div className="bx f" data-dr="-1">
-              <h3>Cybersecurity Lab Practitioner &amp; CTF Competitor</h3>
-              <div className="o text-[#c6f23a]">TryHackMe · Top 2% Globally</div>
-              <div className="d">Continuous Practice · 2026</div>
+              <h3>SOC Operations Trainee</h3>
+              <div className="o text-[#00d4ff]">VRSecurity (Cyber Security Fundamentals)</div>
+              <div className="d">Apr 2026 – Sep 2026</div>
               <ul>
                 <li>
-                  Completed 100+ simulated security labs focusing on SOC L1 alert triage, network exploitation, web security, and Linux privilege escalation.
+                  Monitored security events and practiced alert triage in Wazuh SIEM in lab environments; escalated suspicious network anomalies.
                 </li>
                 <li>
-                  Achieved Rank 1 in Bronze, Silver, and Gold competitive leagues; earned 20+ specialized badges with a 100+ day continuous learning streak.
+                  Ran reconnaissance with Nmap, Nikto, Nuclei, and Wireshark to find exposed ports and vulnerable services; documented findings with remediation steps.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="bub">
+            <div className="bx f" data-dr="1">
+              <h3>Cybersecurity Lab Practitioner &amp; CTF Competitor</h3>
+              <div className="o text-[#c6f23a]">TryHackMe · Top 2% Globally</div>
+              <div className="d">Top 2% Globally</div>
+              <ul>
+                <li>
+                  Completed 100+ labs: SOC L1 alert triage, network exploitation, web security, Linux privilege escalation.
                 </li>
                 <li>
-                  Conducted packet inspection with Wireshark, exploited web application flaws (OWASP Top 10), and documented actionable remediation notes.
+                  Rank 1 in Bronze, Silver, and Gold leagues; 20+ badges; 100+ day streak.
                 </li>
               </ul>
             </div>
@@ -698,30 +717,30 @@ export default function App() {
               <div className="d">2023 – 2026</div>
               <h3>Bachelor of Computer Applications (BCA)</h3>
               <div className="o">Bhakta Kavi Narsinh Mehta University</div>
-              <p style={{ margin: '8px 0 0' }}>CGPA 8.30 / 10 · Sem 1 Rank 1</p>
+              <p style={{ margin: '8px 0 0' }}>CGPA 8.30 / 10</p>
             </div>
 
             <div className="bx edu" data-dr="-1">
-              <div className="d">Sep 2026</div>
-              <h3>Cyber Security Fundamentals Program (CSFP)</h3>
-              <div className="o">VRSecurity · GRAND MASTER</div>
-              <p style={{ margin: '8px 0 0' }}>Credential ID: ID-VRS-008</p>
+              <div className="d">Nov 2026</div>
+              <h3>Offensive Cybersecurity Internship</h3>
+              <div className="o">InLighnX Global · Certificate of Achievement</div>
+              <p style={{ margin: '8px 0 0' }}>Credential ID: ITID6840</p>
             </div>
           </div>
 
           <div className="bub">
             <div className="bx edu" data-dr="-1">
+              <div className="d">Sep 2026</div>
+              <h3>Cyber Security Fundamentals (CSFP)</h3>
+              <div className="o">VRSecurity · Grand Master</div>
+              <p style={{ margin: '8px 0 0' }}>Credential ID: VRS-008</p>
+            </div>
+
+            <div className="bx edu" data-dr="1">
               <div className="d">Jul 2026</div>
               <h3>Certified Cybersecurity Foundations (CORE)</h3>
               <div className="o">Hackviser</div>
               <p style={{ margin: '8px 0 0' }}>Credential ID: HV-CORE-HO4ESOYZ</p>
-            </div>
-
-            <div className="bx edu" data-dr="1">
-              <div className="d">2026 · Global Ranking</div>
-              <h3>TryHackMe Competitive Cybersecurity Standing</h3>
-              <div className="o">TryHackMe Profile: CipherGhost24</div>
-              <p style={{ margin: '8px 0 0' }}>Top 2% Globally · 100+ Completed Labs · 20+ Badges</p>
             </div>
           </div>
         </div>
@@ -742,7 +761,7 @@ export default function App() {
 
             <div className="mt-6 flex flex-wrap items-center gap-4 text-sm font-semibold">
               <a
-                href="/assets/aistudio/ISResume_96235500_96235500.pdf"
+                href="/assets/aistudio/Isha_Sonaria_Resume_Final_d820c878.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-3.5 py-1.5 rounded-full bg-[#1b2a4a] text-[#00d4ff] border border-[#00a3e0]/40 hover:bg-[#253966] transition-colors"
